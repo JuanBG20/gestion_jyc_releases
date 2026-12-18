@@ -17,9 +17,10 @@ Entrá a [**Releases**](../../releases/latest) y bajá `gestion_jyc.exe` de la �
 ## Instalación
 
 1. Ejecutá `gestion_jyc.exe`.
-2. Si Windows muestra **"Windows protegió su PC"**, hacé clic en **Más información** y después en **Ejecutar de todas formas**. El aviso aparece porque el instalador no tiene firma digital. Es seguro si lo bajaste de esta página.
-3. Seguí los pasos del asistente. No hacen falta permisos de administrador.
-4. Abrí **Gestión J&C** desde el menú Inicio, creá tu cuenta o iniciá sesión.
+  1a. Si Windows muestra **"Windows protegió su PC"**, hacé clic en **Más información** y después en **Ejecutar de todas formas**. El aviso aparece porque el instalador no tiene firma digital. Es seguro si lo bajaste de esta página.
+  1b. Si al ejecutar no hace nada, hacé click derecho sobre el archivo, propiedades y tildá la opción de desbloquear. 
+2. Seguí los pasos del asistente. No hacen falta permisos de administrador.
+3. Abrí **Gestión J&C** desde el menú Inicio, creá tu cuenta o iniciá sesión.
 
 ## Actualizar
 
